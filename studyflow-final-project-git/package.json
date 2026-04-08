@@ -1,0 +1,11 @@
+{
+  "name": "studyflow-final-project",
+  "version": "1.0.0",
+  "description": "StudyFlow — final project demonstrating clean code and design patterns",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "count:js": "git ls-files '*.js' | xargs wc -l"
+  }
+}

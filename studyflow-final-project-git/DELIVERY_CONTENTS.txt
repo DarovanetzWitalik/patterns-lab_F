@@ -1,0 +1,6 @@
+Delivery contents prepared in the workspace:
+- ZIP with project files only
+- ZIP with local git repository and branches
+- DOCX explanatory note
+- README with principles, patterns and refactoring techniques
+- line count evidence for JS files

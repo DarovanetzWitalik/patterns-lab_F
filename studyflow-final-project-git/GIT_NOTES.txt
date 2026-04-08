@@ -1,0 +1,5 @@
+This local repository was prepared inside ChatGPT so the project can be shown with a branch structure.
+It is NOT pushed to GitHub automatically.
+After unpacking, you can inspect branches with:
+  git branch -a
+  git log --oneline --graph --all
